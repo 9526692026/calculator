@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="calculator.css">
+</head>
+<body>
+    <h1>CALCULATOR</h1>
+    
+    <div class="calculator">
+<br>
+      <input type="text" id="screen">
+      <br>
+
+     <button class="num" value="7" onclick="appendToDisplay(value)">7</button> 
+     <button class="num" value="8" onclick="appendToDisplay(value)">8</button> 
+     <button class="num" value="9"onclick="appendToDisplay(value)">9</button> 
+     <button class="opr" value="/" onclick="appendToDisplay(value)">/</button> 
+     <br>
+     <button class="num" value="4" onclick="appendToDisplay(value)">4</button> 
+     <button class="num" value="5" onclick="appendToDisplay(value)" >5</button> 
+     <button class="num" value="6" onclick="appendToDisplay(value)">6</button> 
+     <button class="opr" value="*" onclick="appendToDisplay(value)">*</button> 
+     <br>
+     <button class="num" value="1" onclick="appendToDisplay(value)">1</button> 
+     <button class="num" value="2" onclick="appendToDisplay(value)">2</button> 
+     <button class="num" value="3" onclick="appendToDisplay(value)">3</button> 
+     <button class="opr" value="+" onclick="appendToDisplay(value)">+</button> 
+     <br>
+     <button class="clr" value="C" onclick="clr()">C</button> 
+     <button class="num" value="0" onclick="appendToDisplay(value)">0</button> 
+     <button class="rslt" value="=" onclick="findResult(value)">=</button> 
+     <button class="opr" value="-" onclick="appendToDisplay(value)">-</button> 
+
+
+    </div>
+
+    <script src="calc.js"></script>
+
+</div>
+</body>
+</html>
